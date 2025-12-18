@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  min-height: 200vh;
+}
+
+.content {
+  padding: 40px;
+}
+
+.box {
+  height: 400px;
+  background: #f2f2f2;
+  margin: 30px 0;
+  border-radius: 10px;
+}
+
+/* button style */
+#backToTop {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 50px;
+  height: 50px;
+  border: none;
+  border-radius: 50%;
+  background: #000;
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  display: none;
+  transition: 0.3s;
+}
+
+#backToTop:hover {
+  background: #444;
+}
